@@ -39,7 +39,7 @@ int hitungKedalaman(address root, int start);
 #endif
 
 ##### Output 1
-![Screenshot Output Unguided 1_1] https://github.com/daffaeca-a11y/Strukdat-Modul-10/blob/main/output%20modul%2010.png
+![Screenshot Output Unguided 1_1](https://github.com/hanifsaputra1530-hub/laprak_strukdat-10/blob/main/Screenshot%202026-12-07%20235058.png)
 
 File bstree.h merupakan file header yang digunakan untuk mendeklarasikan struktur data dan fungsi-fungsi pada program Binary Search Tree (BST). Di dalamnya terdapat struct Node yang memiliki tiga bagian, yaitu info untuk menyimpan data, left untuk menunjuk ke anak kiri, dan right untuk menunjuk ke anak kanan. Selain itu, terdapat typedef untuk mempermudah penggunaan tipe data dan pointer. File ini juga berisi deklarasi beberapa fungsi, seperti alokasi untuk membuat node baru, insertNode untuk memasukkan data, findNode untuk mencari data, serta printInorder, printPreorder, dan printPostorder untuk menampilkan isi tree. Terdapat juga fungsi hitungJumlahNode untuk menghitung jumlah node, hitungTotalInfo untuk menjumlahkan seluruh nilai, dan hitungKedalaman untuk menghitung kedalaman tree. Secara keseluruhan, file bstree.h berfungsi sebagai tempat deklarasi agar program lebih rapi dan mudah dikelola.
 
@@ -149,7 +149,7 @@ int hitungKedalaman(address root, int start) {
 }
 
 ##### Output 2
-![Screenshot Output Unguided 2_1] https://github.com/daffaeca-a11y/Strukdat-Modul-10/blob/main/output%20modul%2010.png
+![Screenshot Output Unguided 2_1](https://github.com/hanifsaputra1530-hub/laprak_strukdat-10/blob/main/Screenshot%202026-12-07%20235058.png)
 
 File bstree.cpp merupakan file yang berisi implementasi fungsi-fungsi dari bstree.h. Fungsi alokasi digunakan untuk membuat node baru, sedangkan insertNode digunakan untuk memasukkan data sesuai aturan Binary Search Tree. Fungsi findNode digunakan untuk mencari data di dalam tree. Selanjutnya, terdapat fungsi printInorder, printPreorder, dan printPostorder untuk menampilkan data dengan urutan yang berbeda. Kemudian fungsi hitungJumlahNode digunakan untuk menghitung jumlah node, hitungTotalInfo untuk menjumlahkan seluruh nilai, dan hitungKedalaman untuk menghitung kedalaman maksimum tree. Sebagian besar fungsi menggunakan konsep rekursif agar dapat memeriksa setiap node. Secara keseluruhan, file ini berfungsi untuk menjalankan operasi Binary Search Tree, mulai dari memasukkan data, mencari data, menampilkan isi tree, hingga melakukan perhitungan.
 
