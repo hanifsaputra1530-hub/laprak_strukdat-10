@@ -198,7 +198,7 @@ int main() {
 }
 
 ##### Output 3
-![Screenshot Output Unguided 3_1] https://github.com/daffaeca-a11y/Strukdat-Modul-10/blob/main/output%20modul%2010.png
+![Screenshot Output Unguided 3_1](https://github.com/hanifsaputra1530-hub/laprak_strukdat-10/blob/main/Screenshot%202026-12-07%20235058.png)
 
 File main.cpp merupakan file utama yang digunakan untuk menjalankan program Binary Search Tree (BST). Pada bagian awal terdapat #include <iostream> untuk menampilkan output dan #include "bstree.h" untuk memanggil deklarasi fungsi yang sudah dibuat. Variabel root digunakan sebagai akar tree dengan nilai awal Nil. Selanjutnya, fungsi insertNode digunakan untuk memasukkan beberapa data, yaitu 6, 4, 7, 2, 5, 1, dan 3 ke dalam tree sesuai aturan Binary Search Tree. Setelah data dimasukkan, program menampilkan isi tree menggunakan fungsi printInorder, printPreorder, dan printPostorder dengan urutan penampilan yang berbeda. Kemudian, fungsi hitungJumlahNode digunakan untuk menghitung jumlah seluruh node, hitungTotalInfo untuk menjumlahkan semua nilai, dan hitungKedalaman untuk menghitung kedalaman tree. Terakhir, return 0 menandakan bahwa program telah selesai dijalankan dengan baik. Secara keseluruhan, file main.cpp berfungsi untuk menjalankan dan menampilkan hasil dari operasi Binary Search Tree.
 
